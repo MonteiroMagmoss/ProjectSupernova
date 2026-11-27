@@ -1,14 +1,9 @@
 fileFormatVersion: 2
-guid: cfed5e6f88d892346a4c23260674a421
+guid: 0ae15c5379185e6418c3f990a15f3bd5
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects:
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Human
-    second: {fileID: 2100000, guid: 5313678382a13a643998bc3dada5edef, type: 2}
+  externalObjects: {}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -27,7 +22,7 @@ ModelImporter:
     animationDoRetargetingWarnings: 0
     importAnimatedCustomProperties: 0
     importConstraints: 0
-    animationCompression: 1
+    animationCompression: 3
     animationRotationError: 0.5
     animationPositionError: 0.5
     animationScaleError: 0.5
@@ -88,7 +83,257 @@ ModelImporter:
   humanDescription:
     serializedVersion: 3
     human: []
-    skeleton: []
+    skeleton:
+    - name: HumanV3(Clone)
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: armature
+      parentName: HumanV3(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pulso_direito
+      parentName: armature
+      position: {x: -0.5, y: 1.4375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: dedos_dir
+      parentName: armature
+      position: {x: -0.49374998, y: 1.3874999, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: antebraco_dir
+      parentName: armature
+      position: {x: -0.5, y: 1.875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ombro_dir
+      parentName: armature
+      position: {x: -0.375, y: 2.25, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cotovelo_dir
+      parentName: armature
+      position: {x: -0.5, y: 1.90625, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: sovaco_dir
+      parentName: armature
+      position: {x: -0.4375, y: 2.25, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cabeca
+      parentName: armature
+      position: {x: -0, y: 2.4375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pescoco
+      parentName: armature
+      position: {x: -0, y: 2.375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: torax
+      parentName: armature
+      position: {x: -0, y: 1.9375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: abdome
+      parentName: armature
+      position: {x: -0, y: 1.5625, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pe_dir
+      parentName: armature
+      position: {x: -0.1875, y: 0.21875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: calcanhar_dir
+      parentName: armature
+      position: {x: -0.1875, y: 0.375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: batata_dir
+      parentName: armature
+      position: {x: -0.1875, y: 0.875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: coxa_dir
+      parentName: armature
+      position: {x: -0.1625, y: 1.475, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: joelho_dir
+      parentName: armature
+      position: {x: -0.1875, y: 0.796875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cintura
+      parentName: armature
+      position: {x: -0, y: 1.4375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: sovaco_esq
+      parentName: armature
+      position: {x: 0.4375, y: 2.25, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: dedos_esq
+      parentName: armature
+      position: {x: 0.49374998, y: 1.3874999, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pulso_esq
+      parentName: armature
+      position: {x: 0.5, y: 1.4375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: antebraco_esq
+      parentName: armature
+      position: {x: 0.5, y: 1.875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cotovelo_esq
+      parentName: armature
+      position: {x: 0.5, y: 1.90625, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ombro_esq
+      parentName: armature
+      position: {x: 0.375, y: 2.25, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: coxa_esq
+      parentName: armature
+      position: {x: 0.1625, y: 1.475, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: calcanhar_esq
+      parentName: armature
+      position: {x: 0.1875, y: 0.375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pe_esq
+      parentName: armature
+      position: {x: 0.1875, y: 0.21875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: joelho_esq
+      parentName: armature
+      position: {x: 0.1875, y: 0.796875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: batata_esq
+      parentName: armature
+      position: {x: 0.1875, y: 0.875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: quadril
+      parentName: armature
+      position: {x: -0, y: 1.1875, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: perna_dir
+      parentName: quadril
+      position: {x: -0.1875, y: 0.125, z: 0}
+      rotation: {x: -0.000000023283064, y: 5.169879e-24, z: 2.5849394e-24, w: 1}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1.0000001}
+    - name: panturrilha_dir
+      parentName: perna_dir
+      position: {x: -0, y: 0.75, z: 0}
+      rotation: {x: 0.000000023283064, y: -1.4948421e-24, z: -7.754818e-24, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 1.0000001}
+    - name: pe_dir
+      parentName: panturrilha_dir
+      position: {x: -0, y: 0.65625, z: 0}
+      rotation: {x: -1.0658141e-14, y: -3.6750363e-24, z: 1.3205305e-23, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: pe_dir_end
+      parentName: pe_dir
+      position: {x: -0, y: 0.34375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: perna_esq
+      parentName: quadril
+      position: {x: 0.1875, y: 0.125, z: 0}
+      rotation: {x: 0.000000023283064, y: 5.169879e-24, z: -5.169879e-24, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: panturrilha_esq
+      parentName: perna_esq
+      position: {x: -0, y: 0.75, z: 0}
+      rotation: {x: -0, y: -0, z: -1.2037062e-31, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pe_esq
+      parentName: panturrilha_esq
+      position: {x: -0, y: 0.65625, z: 0}
+      rotation: {x: -0.000000023283064, y: -5.169879e-24, z: 5.169879e-24, w: 1}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000004}
+    - name: pe_esq_end
+      parentName: pe_esq
+      position: {x: -0, y: 0.34375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: barriga
+      parentName: quadril
+      position: {x: -0, y: 0.1875, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: peito
+      parentName: barriga
+      position: {x: -0, y: 0.375, z: 0}
+      rotation: {x: -0, y: -0, z: -0.2663498, w: 0.9638765}
+      scale: {x: 1, y: 1, z: 1}
+    - name: biceps_dir
+      parentName: peito
+      position: {x: -0.5, y: 0.3125, z: 0}
+      rotation: {x: 0.000000021637101, y: -4.90886e-10, z: 0.021083415, w: 0.9997778}
+      scale: {x: 1, y: 1, z: 1}
+    - name: braco_dir
+      parentName: biceps_dir
+      position: {x: 7.654042e-18, y: 0.375, z: 0}
+      rotation: {x: -0.000000023277888, y: 4.9088367e-10, z: 0.021083293, w: 0.99977773}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: mao_dir
+      parentName: braco_dir
+      position: {x: -0, y: 0.4375, z: 0}
+      rotation: {x: -0, y: -0, z: -1.2037062e-31, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: mao_dir_end
+      parentName: mao_dir
+      position: {x: -0, y: 0.25, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: biceps_esq
+      parentName: peito
+      position: {x: 0.5, y: 0.375, z: 0}
+      rotation: {x: -0.000000034924597, y: 2.5849394e-24, z: 1.2924698e-24, w: 1}
+      scale: {x: 1.0000005, y: 1.0000004, z: 1}
+    - name: braco_esq
+      parentName: biceps_esq
+      position: {x: -0, y: 0.4375, z: 0}
+      rotation: {x: 0.000000034924597, y: -1.9721523e-31, z: 1.9387046e-24, w: 1}
+      scale: {x: 1.0000001, y: 0.99999976, z: 1.0000001}
+    - name: mao_esq
+      parentName: braco_esq
+      position: {x: -0, y: 0.4375, z: 0}
+      rotation: {x: -0, y: -0, z: 6.887662e-39, w: 1}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1}
+    - name: mao_esq_end
+      parentName: mao_esq
+      position: {x: -0, y: 0.25, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cabeca
+      parentName: peito
+      position: {x: -0, y: 0.5, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cabeca_end
+      parentName: cabeca
+      position: {x: -0, y: 0.4375, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
     armTwist: 0.5
     foreArmTwist: 0.5
     upperLegTwist: 0.5
@@ -105,7 +350,7 @@ ModelImporter:
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 0
+  avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0
