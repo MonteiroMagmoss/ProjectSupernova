@@ -10,6 +10,7 @@ public class Player : MonoBehaviour
     [Header("Player Settings")]
     [SerializeField] int starterHealth = 100;
     [SerializeField] float damageTime = .5f;
+    [SerializeField] float runSpeed = 6f;
     [SerializeField] Slider lifeSlider;
     [SerializeField] Slider staminaSlider;
     [SerializeField] GameObject damageScreen;
@@ -22,6 +23,7 @@ public class Player : MonoBehaviour
     [SerializeField] GameObject flashHitEffect;
     [SerializeField] ParticleSystem fireEffect;
 
+    float startMoveSpeed;
     float staminaMaxValue = 100f;
     float staminaCurrentValue = 100f;
     int currentAmmo;
@@ -30,6 +32,7 @@ public class Player : MonoBehaviour
     const string ENEMY_TAG = "Enemy";
 
     StarterAssetsInputs starterAssetsInputs;
+    FirstPersonController firstPersonController;
 
     void Awake()
     {
@@ -37,10 +40,12 @@ public class Player : MonoBehaviour
         staminaSlider.value = staminaCurrentValue;
         currenHealth = starterHealth;
         starterAssetsInputs = GetComponent<StarterAssetsInputs>();
+        firstPersonController = GetComponent<FirstPersonController>();
     }
 
     void Start()
     {
+        startMoveSpeed = firstPersonController.MoveSpeed;
         currentAmmo = ammoMagazine;
     }
 
@@ -80,15 +85,20 @@ public class Player : MonoBehaviour
     {
         if(staminaCurrentValue <= staminaMaxValue && !starterAssetsInputs.sprint)
         {
-            staminaCurrentValue += .5f;
+            staminaCurrentValue += .25f;
         }
         
         if(staminaCurrentValue > 0)
         {   
             if(starterAssetsInputs.sprint)
             {
+                firstPersonController.ChangeSprintSpeed(runSpeed);
                 staminaCurrentValue -= .25f;
             } 
+        } 
+        else
+        {
+            firstPersonController.ChangeSprintSpeed(startMoveSpeed);
         }
     }
     void ControleRecarga()
