@@ -11,6 +11,7 @@ public class Player : MonoBehaviour
     [SerializeField] int starterHealth = 100;
     [SerializeField] float damageTime = .5f;
     [SerializeField] Slider lifeSlider;
+    [SerializeField] Slider staminaSlider;
     [SerializeField] GameObject damageScreen;
 
     [Header("Weapon Settings")]
@@ -21,7 +22,9 @@ public class Player : MonoBehaviour
     [SerializeField] GameObject flashHitEffect;
     [SerializeField] ParticleSystem fireEffect;
 
-    [SerializeField] int currentAmmo;
+    float staminaMaxValue = 100f;
+    float staminaCurrentValue = 100f;
+    int currentAmmo;
     float currenHealth;
     float tempoUltimoDisparo = 0;
     const string ENEMY_TAG = "Enemy";
@@ -31,6 +34,7 @@ public class Player : MonoBehaviour
     void Awake()
     {
         lifeSlider.value = starterHealth;
+        staminaSlider.value = staminaCurrentValue;
         currenHealth = starterHealth;
         starterAssetsInputs = GetComponent<StarterAssetsInputs>();
     }
@@ -45,6 +49,8 @@ public class Player : MonoBehaviour
     {
         ammoText.text = currentAmmo.ToString();
 
+        staminaSlider.value = staminaCurrentValue;
+
         tempoUltimoDisparo += Time.deltaTime;
 
         if(currenHealth <= 0)
@@ -54,6 +60,8 @@ public class Player : MonoBehaviour
         ControleDisparo();
         
         ControleRecarga();
+
+        ControleCorrida();
     }
 
     void OnTriggerEnter(Collider other)
@@ -67,6 +75,21 @@ public class Player : MonoBehaviour
     {
         yield return new WaitForSeconds(time);
         damageScreen.SetActive(false);
+    }
+    void ControleCorrida()
+    {
+        if(staminaCurrentValue <= staminaMaxValue && !starterAssetsInputs.sprint)
+        {
+            staminaCurrentValue += .5f;
+        }
+        
+        if(staminaCurrentValue > 0)
+        {   
+            if(starterAssetsInputs.sprint)
+            {
+                staminaCurrentValue -= .25f;
+            } 
+        }
     }
     void ControleRecarga()
     {
@@ -96,6 +119,10 @@ public class Player : MonoBehaviour
             if(Physics.Raycast(Camera.main.transform.position, Camera.main.transform.forward, out hit, Mathf.Infinity))
             {
                 Instantiate(flashHitEffect, hit.point, Quaternion.identity);
+
+                //Collider colisao = hit.collider.GetComponentInParent<Collider>();
+
+                //Destroy(colisao.gameObject); 
             }
 
             Debug.Log("Botão pressionado!");
