@@ -21,10 +21,13 @@ public class Player : MonoBehaviour
     [SerializeField] float fireRate = .5f;
     [SerializeField] GameObject primaryWeapon;
     [SerializeField] GameObject secondaryWeapon;
+    [SerializeField] GameObject primaryWeaponUI;
+    [SerializeField] GameObject secondaryWeaponUI;
     [SerializeField] TMP_Text ammoText;
     [SerializeField] TMP_Text currentAmmoText;
     [SerializeField] GameObject flashHitEffect;
-    [SerializeField] ParticleSystem fireEffect;
+    [SerializeField] ParticleSystem primaryFireFlashEffect;
+    [SerializeField] ParticleSystem secondaryFireFlashEffect;
 
     float startMoveSpeed;
     float staminaMaxValue = 100f;
@@ -72,21 +75,7 @@ public class Player : MonoBehaviour
 
         ControleCorrida();
 
-        if(starterAssetsInputs.changeWeapon)
-        {
-            //Destroy(this.gameObject);
-            if(primaryWeapon.activeSelf)
-            {
-                primaryWeapon.SetActive(false);
-                secondaryWeapon.SetActive(true);
-            }
-            else
-            {
-                primaryWeapon.SetActive(true);
-                secondaryWeapon.SetActive(false);
-            }
-            starterAssetsInputs.changeWeapon = false;
-        }
+        SwitchWeapon();
     }
 
     void OnTriggerEnter(Collider other)
@@ -121,6 +110,28 @@ public class Player : MonoBehaviour
             firstPersonController.ChangeSprintSpeed(startMoveSpeed);
         }
     }
+    void SwitchWeapon()
+    {
+        if(starterAssetsInputs.changeWeapon)
+        {
+            //Destroy(this.gameObject);
+            if(primaryWeapon.activeSelf)
+            {
+                primaryWeapon.SetActive(false);
+                secondaryWeapon.SetActive(true);
+                primaryWeaponUI.SetActive(false);
+                secondaryWeaponUI.SetActive(true);
+            }
+            else
+            {
+                primaryWeapon.SetActive(true);
+                secondaryWeapon.SetActive(false);
+                primaryWeaponUI.SetActive(true);
+                secondaryWeaponUI.SetActive(false);
+            }
+            starterAssetsInputs.changeWeapon = false;
+        }
+    }
     void ControleRecarga()
     {
         if(!starterAssetsInputs.reload) return;
@@ -142,7 +153,8 @@ public class Player : MonoBehaviour
         {
             currentAmmo--;
 
-            fireEffect.Play();
+            primaryFireFlashEffect.Play();
+            secondaryFireFlashEffect.Play();
 
             RaycastHit hit;
 
