@@ -10,6 +10,8 @@ public class Weapon : MonoBehaviour
     [SerializeField] int primaryAmmoMagazine = 30;
     [SerializeField] int secondaryAmmoMagazine = 30;
     [SerializeField] float fireRate = .5f;
+    [SerializeField] float primaryFireRate = .5f;
+    [SerializeField] float secondaryFireRate = .5f;
     [SerializeField] GameObject primaryWeapon;
     [SerializeField] GameObject secondaryWeapon;
     [SerializeField] GameObject primaryWeaponUI;
@@ -32,6 +34,7 @@ public class Weapon : MonoBehaviour
     void Start()
     {
         currentAmmo = ammoMagazine;
+        fireRate = secondaryFireRate;
     }
 
     // Update is called once per frame
@@ -60,6 +63,8 @@ void SwitchWeapon()
                 primaryWeaponUI.SetActive(false);
                 secondaryWeaponUI.SetActive(true);
                 ammoMagazine = secondaryAmmoMagazine;
+                currentAmmo = secondaryAmmoMagazine;
+                fireRate = secondaryFireRate;
             }
             else
             {
@@ -68,6 +73,8 @@ void SwitchWeapon()
                 primaryWeaponUI.SetActive(true);
                 secondaryWeaponUI.SetActive(false);
                 ammoMagazine = primaryAmmoMagazine;
+                currentAmmo = primaryAmmoMagazine;
+                fireRate = primaryFireRate;
             }
             starterAssetsInputs.changeWeapon = false;
         }
