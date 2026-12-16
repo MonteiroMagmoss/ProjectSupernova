@@ -7359,6 +7359,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 925585460}
     - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: primaryFireRate
+      value: 0.125
+      objectReference: {fileID: 0}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: primaryWeaponUI
       value: 
       objectReference: {fileID: 13611585}
@@ -7367,9 +7371,17 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 777929041}
     - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: secondaryFireRate
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: secondaryWeaponUI
       value: 
       objectReference: {fileID: 1390842327}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: secondaryAmmoMagazine
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: primaryFireFlashEffect
       value: 
@@ -7378,6 +7390,10 @@ PrefabInstance:
       propertyPath: secondaryFireFlashEffect
       value: 
       objectReference: {fileID: 1804939103}
+    - target: {fileID: 758372977741970507, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2939799298428462330, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.34067
@@ -7446,9 +7462,17 @@ PrefabInstance:
       propertyPath: secondaryWeaponUI
       value: 
       objectReference: {fileID: 1390842327}
+    - target: {fileID: 6661531254149411119, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 9212974950387372176, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: m_Name
       value: PlayerPrefab
+      objectReference: {fileID: 0}
+    - target: {fileID: 9212974950387372176, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
