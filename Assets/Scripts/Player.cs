@@ -19,7 +19,10 @@ public class Player : MonoBehaviour
     [SerializeField] int damage = 10;
     [SerializeField] int ammoMagazine = 30;
     [SerializeField] float fireRate = .5f;
+    [SerializeField] GameObject primaryWeapon;
+    [SerializeField] GameObject secondaryWeapon;
     [SerializeField] TMP_Text ammoText;
+    [SerializeField] TMP_Text currentAmmoText;
     [SerializeField] GameObject flashHitEffect;
     [SerializeField] ParticleSystem fireEffect;
 
@@ -52,7 +55,8 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        ammoText.text = currentAmmo.ToString();
+        currentAmmoText.text = currentAmmo.ToString();
+        ammoText.text = ammoMagazine.ToString();
 
         staminaSlider.value = staminaCurrentValue;
 
@@ -67,6 +71,22 @@ public class Player : MonoBehaviour
         ControleRecarga();
 
         ControleCorrida();
+
+        if(starterAssetsInputs.changeWeapon)
+        {
+            //Destroy(this.gameObject);
+            if(primaryWeapon.activeSelf)
+            {
+                primaryWeapon.SetActive(false);
+                secondaryWeapon.SetActive(true);
+            }
+            else
+            {
+                primaryWeapon.SetActive(true);
+                secondaryWeapon.SetActive(false);
+            }
+            starterAssetsInputs.changeWeapon = false;
+        }
     }
 
     void OnTriggerEnter(Collider other)
