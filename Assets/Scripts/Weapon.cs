@@ -7,6 +7,8 @@ public class Weapon : MonoBehaviour
     [Header("Weapon Settings")]
     [SerializeField] int damage = 10;
     [SerializeField] int ammoMagazine = 30;
+    [SerializeField] int primaryAmmoMagazine = 30;
+    [SerializeField] int secondaryAmmoMagazine = 30;
     [SerializeField] float fireRate = .5f;
     [SerializeField] GameObject primaryWeapon;
     [SerializeField] GameObject secondaryWeapon;
@@ -57,6 +59,7 @@ void SwitchWeapon()
                 secondaryWeapon.SetActive(true);
                 primaryWeaponUI.SetActive(false);
                 secondaryWeaponUI.SetActive(true);
+                ammoMagazine = secondaryAmmoMagazine;
             }
             else
             {
@@ -64,6 +67,7 @@ void SwitchWeapon()
                 secondaryWeapon.SetActive(false);
                 primaryWeaponUI.SetActive(true);
                 secondaryWeaponUI.SetActive(false);
+                ammoMagazine = primaryAmmoMagazine;
             }
             starterAssetsInputs.changeWeapon = false;
         }
@@ -102,8 +106,6 @@ void SwitchWeapon()
 
                 //Destroy(colisao.gameObject); 
             }
-
-            Debug.Log("Botão pressionado!");
             tempoUltimoDisparo = 0f;
         }
     }

@@ -48,7 +48,7 @@ public class Player : MonoBehaviour
         {
             Destroy(this.gameObject);
         }
-        
+
         ControleCorrida();
     }
 
@@ -89,7 +89,6 @@ public class Player : MonoBehaviour
     {
         currenHealth -= 10;
         lifeSlider.value = currenHealth;
-        Debug.Log(currenHealth);
         damageScreen.SetActive(true);
         StartCoroutine(DisableScreenDamage(damageTime));
     }
