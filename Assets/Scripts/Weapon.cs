@@ -1,4 +1,5 @@
 using UnityEngine;
+using StarterAssets;
 using TMPro;
 
 public class Weapon : MonoBehaviour
@@ -16,15 +17,94 @@ public class Weapon : MonoBehaviour
     [SerializeField] GameObject flashHitEffect;
     [SerializeField] ParticleSystem primaryFireFlashEffect;
     [SerializeField] ParticleSystem secondaryFireFlashEffect;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+    int currentAmmo;
+    float tempoUltimoDisparo = 0;
+
+    StarterAssetsInputs starterAssetsInputs;
+
+    void Awake()
+    {
+        starterAssetsInputs = GetComponent<StarterAssetsInputs>();
+    }
     void Start()
     {
-        
+        currentAmmo = ammoMagazine;
     }
 
     // Update is called once per frame
     void Update()
     {
+        currentAmmoText.text = currentAmmo.ToString();
+        ammoText.text = ammoMagazine.ToString();
+
+        tempoUltimoDisparo += Time.deltaTime;
+
+        ControleDisparo();
         
+        ControleRecarga();
+
+        SwitchWeapon();
+    }
+void SwitchWeapon()
+    {
+        if(starterAssetsInputs.changeWeapon)
+        {
+            //Destroy(this.gameObject);
+            if(primaryWeapon.activeSelf)
+            {
+                primaryWeapon.SetActive(false);
+                secondaryWeapon.SetActive(true);
+                primaryWeaponUI.SetActive(false);
+                secondaryWeaponUI.SetActive(true);
+            }
+            else
+            {
+                primaryWeapon.SetActive(true);
+                secondaryWeapon.SetActive(false);
+                primaryWeaponUI.SetActive(true);
+                secondaryWeaponUI.SetActive(false);
+            }
+            starterAssetsInputs.changeWeapon = false;
+        }
+    }
+    void ControleRecarga()
+    {
+        if(!starterAssetsInputs.reload) return;
+
+        currentAmmo += ammoMagazine;
+
+        if(currentAmmo > ammoMagazine)
+        {
+            currentAmmo = ammoMagazine;
+        }
+    }
+    void ControleDisparo()
+    {
+        if(!starterAssetsInputs.shoot) return;
+
+        if(currentAmmo <= 0) return;
+
+        if (tempoUltimoDisparo >= fireRate)
+        {
+            currentAmmo--;
+
+            primaryFireFlashEffect.Play();
+            secondaryFireFlashEffect.Play();
+
+            RaycastHit hit;
+
+            if(Physics.Raycast(Camera.main.transform.position, Camera.main.transform.forward, out hit, Mathf.Infinity))
+            {
+                Instantiate(flashHitEffect, hit.point, Quaternion.identity);
+
+                //Collider colisao = hit.collider.GetComponentInParent<Collider>();
+
+                //Destroy(colisao.gameObject); 
+            }
+
+            Debug.Log("Botão pressionado!");
+            tempoUltimoDisparo = 0f;
+        }
     }
 }

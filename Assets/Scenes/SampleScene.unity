@@ -3589,11 +3589,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -3172007704670289245, guid: 466802edb40c5994e9e5cb7966da9ed6, type: 3}
   m_PrefabInstance: {fileID: 1427094936}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1016013060 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7728388741348399271, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-  m_PrefabInstance: {fileID: 6353261438463522383}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1059882431 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6661531254149411119, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
@@ -5904,11 +5899,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 3215e2de7ad858e4b8bb7799c4b9ac0a, type: 3}
   m_PrefabInstance: {fileID: 609176667}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1804939100 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8301990029606237743, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-  m_PrefabInstance: {fileID: 6353261438463522383}
-  m_PrefabAsset: {fileID: 0}
 --- !u!198 &1804939103 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 4717214172065697156, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
@@ -7344,10 +7334,50 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 758372977741970507, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: m_IsActive
-      value: 0
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: ammoText
+      value: 
+      objectReference: {fileID: 1580415551}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: fireRate
+      value: 0.125
       objectReference: {fileID: 0}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: ammoMagazine
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: primaryWeapon
+      value: 
+      objectReference: {fileID: 1059882431}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: flashHitEffect
+      value: 
+      objectReference: {fileID: 2958176849837560987, guid: 975090541bf7b8d46a9bb65b86b1f2fa, type: 3}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: currentAmmoText
+      value: 
+      objectReference: {fileID: 925585460}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: primaryWeaponUI
+      value: 
+      objectReference: {fileID: 13611585}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: secondaryWeapon
+      value: 
+      objectReference: {fileID: 777929041}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: secondaryWeaponUI
+      value: 
+      objectReference: {fileID: 1390842327}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: primaryFireFlashEffect
+      value: 
+      objectReference: {fileID: 1941383561}
+    - target: {fileID: 163365554225964961, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
+      propertyPath: secondaryFireFlashEffect
+      value: 
+      objectReference: {fileID: 1804939103}
     - target: {fileID: 2939799298428462330, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.34067
@@ -7388,38 +7418,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3389426387927842362, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: InitialModule.startSpeed.scalar
-      value: 3000
-      objectReference: {fileID: 0}
-    - target: {fileID: 3930635842796632563, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: ammoText
       value: 
       objectReference: {fileID: 1580415551}
     - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: fireEffect
-      value: 
-      objectReference: {fileID: 1941383561}
-    - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: lifeSlider
       value: 
       objectReference: {fileID: 2016495927}
     - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: ammoMagazine
-      value: 7
-      objectReference: {fileID: 0}
-    - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: damageScreen
       value: 
       objectReference: {fileID: 1584970113}
-    - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: primaryWeapon
-      value: 
-      objectReference: {fileID: 1059882431}
     - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: staminaSlider
       value: 
@@ -7433,33 +7443,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 13611585}
     - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: secondaryWeapon
-      value: 
-      objectReference: {fileID: 777929041}
-    - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: secondaryWeaponUI
       value: 
       objectReference: {fileID: 1390842327}
-    - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: primaryFlashHitEffect
-      value: 
-      objectReference: {fileID: 1016013060}
-    - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: primaryFireFlashEffect
-      value: 
-      objectReference: {fileID: 1941383561}
-    - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: secondaryFlashHitEffect
-      value: 
-      objectReference: {fileID: 1804939100}
-    - target: {fileID: 4849509993678436895, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: secondaryFireFlashEffect
-      value: 
-      objectReference: {fileID: 1804939103}
-    - target: {fileID: 6661531254149411119, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 9212974950387372176, guid: 7bfc15a43d5ad204287fca8d9d919025, type: 3}
       propertyPath: m_Name
       value: PlayerPrefab
