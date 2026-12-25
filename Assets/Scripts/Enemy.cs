@@ -23,6 +23,11 @@ public class Enemy : MonoBehaviour
     {
         if (!player) return;
 
-        agent.SetDestination(player.transform.position);
+        gameObject.transform.LookAt(player.transform.position);
+
+        if((transform.position - player.transform.position).sqrMagnitude < 20f)
+        {
+            agent.SetDestination(player.transform.position);
+        }
     }
 }
