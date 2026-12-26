@@ -25,7 +25,7 @@ public class Enemy : MonoBehaviour
 
         gameObject.transform.LookAt(player.transform.position);
 
-        if((transform.position - player.transform.position).sqrMagnitude < 20f)
+        if(Vector3.Distance(gameObject.transform.position, player.transform.position) > 10f)
         {
             agent.SetDestination(player.transform.position);
         }
